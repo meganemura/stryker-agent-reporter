@@ -1,8 +1,8 @@
 # stryker-agent-reporter
 
-[Stryker](https://stryker-mutator.io/) 用の、コーディングエージェント向け reporter。
-[JSON Lines](https://jsonlines.org/) を書く。
-エージェントが手を打てる mutant 1 件につき 1 行、summary 1 行、そして実行の途中でも読める partial file を書く。
+コーディングエージェント向けの [Stryker](https://stryker-mutator.io/) レポーターです。
+エージェントが対処できるミュータントごとに 1 行、集計結果に 1 行を使い、[JSON Lines](https://jsonlines.org/) 形式で出力します。
+実行途中でも読める中間ファイルも作成します。
 
 ## インストール
 
