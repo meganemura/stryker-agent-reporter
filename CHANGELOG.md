@@ -2,6 +2,12 @@
 
 Before 1.0, a minor version may change the API.
 
+## Unreleased
+
+### Changed
+
+- Node.js 24 or newer is required (`engines.node` is `>=24`). Node.js 22 is in maintenance, and CI no longer runs on it.
+
 ## 0.3.0 (2026-10-16)
 
 - A release no longer starts from a pushed tag. A version bump in `package.json` that lands on `main` starts the publish workflow, and after `npm publish` succeeds, the workflow creates the `v<version>` tag and the GitHub release. See `docs/releasing.md`.
